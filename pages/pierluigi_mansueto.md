@@ -41,6 +41,11 @@ title: Pierluigi Mansueto
     <h2>Publications</h2>
     <ol>
         <li>
+        <strong>Safely Exploring Large Momentum Steps with Stochastic Curve Searches</strong><br>
+        D. Pucci, F. Donnini, P. Mansueto, M. Lapucci.<br>
+        <em> Accepted in Transactions on Machine Learning Research</em> (2026). DOI: <a href="https://openreview.net/forum?id=Uk4Y5Ng0vb">openreview.net/forum?id=Uk4Y5Ng0vb</a>
+        </li>
+        <li>
         <strong>A nonmonotone front descent method for bound-constrained multi-objective optimization.</strong><br>
         P. Mansueto.<br>
         <em> Computational Optimization and Applications</em> (2026). DOI: <a href="https://doi.org/10.1007/s10589-026-00822-z">10.1007/s10589-026-00822-z</a>
@@ -204,6 +209,7 @@ title: Pierluigi Mansueto
         <h2>Software</h2>
         <ul>
 
+        <li>SCS v1.0.0 — <a href="https://github.com/dadoPuccio/SCS">github.com/dadoPuccio/SCS</a></li>
         <li>constrained_scs v1.0.0 — <a href="https://github.com/pierlumanzu/constrained_scs">github.com/pierlumanzu/constrained_scs</a></li>
         <li>fpd_nmt v1.0.0 — <a href="https://github.com/pierlumanzu/fpd_nmt">github.com/pierlumanzu/fpd_nmt</a></li>
         <li>cs_hb v1.0.0 — <a href="https://github.com/dfede3/cs_hb">github.com/dfede3/cs_hb</a></li>

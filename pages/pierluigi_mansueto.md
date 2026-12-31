@@ -210,6 +210,7 @@ title: Pierluigi Mansueto
         <ul>
 
         <li>SCS v1.0.0 — <a href="https://github.com/dadoPuccio/SCS">github.com/dadoPuccio/SCS</a></li>
+        <li>RFXYBH-Riemann v1.0.0 — <a href="https://github.com/LorenzoCiarpa/RFXYBH-Riemann">github.com/LorenzoCiarpa/RFXYBH-Riemann</a></li>
         <li>constrained_scs v1.0.0 — <a href="https://github.com/pierlumanzu/constrained_scs">github.com/pierlumanzu/constrained_scs</a></li>
         <li>fpd_nmt v1.0.0 — <a href="https://github.com/pierlumanzu/fpd_nmt">github.com/pierlumanzu/fpd_nmt</a></li>
         <li>cs_hb v1.0.0 — <a href="https://github.com/dfede3/cs_hb">github.com/dfede3/cs_hb</a></li>
